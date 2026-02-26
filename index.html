@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketing DGTL — Agencia de Marketing Digital</title>
+  <meta name="description" content="Marketing DGTL es tu agencia de marketing digital en Chile. Diseñamos sitios web, automatizaciones, estrategias en redes sociales y campañas de Google Ads que convierten." />
+  <meta name="keywords" content="agencia marketing digital, diseño web Chile, Google Ads, redes sociales, automatizaciones, SEO" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Marketing DGTL — Agencia de Marketing Digital" />
+  <meta property="og:description" content="Diseñamos experiencias digitales que convierten visitas en clientes." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Marketing DGTL inicio">
+        <span class="logo-mark">M</span>
+        <span class="logo-text">arketing<em>DGTL</em></span>
+      </a>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#trabajos" class="nav-link">Trabajos</a></li>
+        <li><a href="#proceso" class="nav-link">Proceso</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+      </ul>
+      <a href="#contacto" class="btn btn-primary nav-cta" id="nav-cta">Hablar con un experto</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-label="Sección principal">
+    <div class="hero-orb hero-orb--1" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb--2" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb--3" aria-hidden="true"></div>
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <div class="hero-container">
+      <div class="hero-badge" data-reveal="fade-up">
+        <span class="badge-dot" aria-hidden="true"></span>
+        Agencia Premium · Chile
+      </div>
+
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-line" data-reveal="word-reveal" data-delay="0">Hacemos crecer</span>
+        <span class="hero-line hero-line--accent" data-reveal="word-reveal" data-delay="150">tu negocio</span>
+        <span class="hero-line" data-reveal="word-reveal" data-delay="300">en el mundo digital.</span>
+      </h1>
+
+      <p class="hero-subtitle" data-reveal="fade-up" data-delay="500">
+        Diseño web de alto impacto, automatizaciones inteligentes, estrategias en redes sociales y campañas de Google Ads que convierten visitas en clientes.
+      </p>
+
+      <div class="hero-actions" data-reveal="fade-up" data-delay="650">
+        <a href="#contacto" class="btn btn-primary btn-lg magnetic" id="hero-cta-main">Comenzar ahora</a>
+        <a href="#trabajos" class="btn btn-ghost btn-lg" id="hero-cta-works">Ver nuestros trabajos</a>
+      </div>
+
+      <div class="hero-scroll-indicator" aria-hidden="true">
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+
+    <!-- Marquee strip -->
+    <div class="hero-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Diseño Web</span><span class="sep">✦</span>
+        <span>Google Ads</span><span class="sep">✦</span>
+        <span>Automatizaciones</span><span class="sep">✦</span>
+        <span>Redes Sociales</span><span class="sep">✦</span>
+        <span>Landing Pages</span><span class="sep">✦</span>
+        <span>Email Marketing</span><span class="sep">✦</span>
+        <span>SEO</span><span class="sep">✦</span>
+        <span>Diseño Web</span><span class="sep">✦</span>
+        <span>Google Ads</span><span class="sep">✦</span>
+        <span>Automatizaciones</span><span class="sep">✦</span>
+        <span>Redes Sociales</span><span class="sep">✦</span>
+        <span>Landing Pages</span><span class="sep">✦</span>
+        <span>Email Marketing</span><span class="sep">✦</span>
+        <span>SEO</span><span class="sep">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       STATS
+  ══════════════════════════════════════ -->
+  <section class="stats" id="stats" aria-label="Estadísticas">
+    <div class="stats-container">
+      <div class="stat-item" data-reveal="fade-up" data-delay="0">
+        <span class="stat-number" data-count="120" id="stat-projects">0</span>
+        <span class="stat-suffix">+</span>
+        <p class="stat-label">Proyectos entregados</p>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item" data-reveal="fade-up" data-delay="150">
+        <span class="stat-number" data-count="85" id="stat-clients">0</span>
+        <span class="stat-suffix">+</span>
+        <p class="stat-label">Clientes satisfechos</p>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item" data-reveal="fade-up" data-delay="300">
+        <span class="stat-number" data-count="6" id="stat-years">0</span>
+        <span class="stat-suffix">+</span>
+        <p class="stat-label">Años de experiencia</p>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item" data-reveal="fade-up" data-delay="450">
+        <span class="stat-number" data-count="340" id="stat-percent">0</span>
+        <span class="stat-suffix">%</span>
+        <p class="stat-label">Retorno promedio (ROI)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SERVICIOS
+  ══════════════════════════════════════ -->
+  <section class="services" id="servicios" aria-label="Servicios">
+    <div class="section-container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-tag">Lo que hacemos</span>
+        <h2 class="section-title">Servicios <em>creativos.</em></h2>
+        <p class="section-desc">Construimos estrategias digitales que impulsan marcas, generan leads y escalan negocios.</p>
+      </div>
+
+      <div class="services-accordion" id="services-accordion" role="list">
+
+        <!-- Service 1 -->
+        <div class="service-item" data-reveal="fade-up" data-delay="0" role="listitem">
+          <button class="service-header" aria-expanded="false" aria-controls="svc-1" id="svc-btn-1">
+            <span class="svc-num">01</span>
+            <span class="svc-title">Diseño &amp; Desarrollo Web</span>
+            <span class="svc-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="service-body" id="svc-1" role="region" aria-labelledby="svc-btn-1">
+            <div class="service-body-inner">
+              <p>Creamos sitios web y landing pages de alto rendimiento que no solo impresionan visualmente, sino que están optimizados para convertir. Desde startups hasta corporaciones, cada proyecto es único.</p>
+              <ul class="svc-tags">
+                <li>Landing Pages</li>
+                <li>E-commerce</li>
+                <li>Sitios Corporativos</li>
+                <li>Portafolios</li>
+                <li>Web Apps</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-item" data-reveal="fade-up" data-delay="100" role="listitem">
+          <button class="service-header" aria-expanded="false" aria-controls="svc-2" id="svc-btn-2">
+            <span class="svc-num">02</span>
+            <span class="svc-title">Automatizaciones &amp; CRM</span>
+            <span class="svc-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="service-body" id="svc-2" role="region" aria-labelledby="svc-btn-2">
+            <div class="service-body-inner">
+              <p>Automatizamos tus procesos de negocio para que trabajes de forma más inteligente. Integramos CRMs, chatbots, flujos de email y pipelines de ventas que funcionan mientras tú duermes.</p>
+              <ul class="svc-tags">
+                <li>Make / Zapier</li>
+                <li>HubSpot / Zoho</li>
+                <li>Chatbots IA</li>
+                <li>Email Flows</li>
+                <li>Lead Nurturing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-item" data-reveal="fade-up" data-delay="200" role="listitem">
+          <button class="service-header" aria-expanded="false" aria-controls="svc-3" id="svc-btn-3">
+            <span class="svc-num">03</span>
+            <span class="svc-title">Manejo de Redes Sociales</span>
+            <span class="svc-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="service-body" id="svc-3" role="region" aria-labelledby="svc-btn-3">
+            <div class="service-body-inner">
+              <p>Gestionamos tu presencia en redes sociales con estrategia, creatividad y data. Creamos contenido que engancha, comunidades que crecen y campañas que venden.</p>
+              <ul class="svc-tags">
+                <li>Instagram</li>
+                <li>TikTok</li>
+                <li>LinkedIn</li>
+                <li>Content Strategy</li>
+                <li>Community Mgmt</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-item" data-reveal="fade-up" data-delay="300" role="listitem">
+          <button class="service-header" aria-expanded="false" aria-controls="svc-4" id="svc-btn-4">
+            <span class="svc-num">04</span>
+            <span class="svc-title">Campañas Google Ads</span>
+            <span class="svc-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="service-body" id="svc-4" role="region" aria-labelledby="svc-btn-4">
+            <div class="service-body-inner">
+              <p>Creamos y optimizamos campañas de Google Ads con enfoque en máximo ROI. Usamos estrategias avanzadas de puja, segmentación y remarketing para que cada peso invertido trabaje al máximo.</p>
+              <ul class="svc-tags">
+                <li>Search Ads</li>
+                <li>Display</li>
+                <li>YouTube Ads</li>
+                <li>Performance Max</li>
+                <li>Remarketing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       TRABAJOS / PORTFOLIO
+  ══════════════════════════════════════ -->
+  <section class="works" id="trabajos" aria-label="Trabajos recientes">
+    <div class="section-container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-tag">Nuestro trabajo</span>
+        <h2 class="section-title">Resultados <em>reales.</em></h2>
+        <p class="section-desc">Proyectos que demuestran nuestro compromiso con la excelencia y los resultados medibles.</p>
+      </div>
+
+      <div class="works-grid" role="list">
+        <article class="work-card work-card--large" data-reveal="fade-up" data-delay="0" role="listitem">
+          <div class="work-card-img" style="background: linear-gradient(135deg, #0affed22, #7c3aed33)">
+            <div class="work-card-glyph">⚡</div>
+          </div>
+          <div class="work-card-overlay">
+            <span class="work-tag">E-commerce · Google Ads</span>
+            <h3>VoltShop — Tienda Online</h3>
+            <p>+280% en ventas en 90 días mediante rediseño web y campañas PPC optimizadas.</p>
+            <a href="#contacto" class="btn btn-ghost btn-sm">Ver caso →</a>
+          </div>
+        </article>
+
+        <article class="work-card" data-reveal="fade-up" data-delay="150" role="listitem">
+          <div class="work-card-img" style="background: linear-gradient(135deg, #7c3aed33, #0affed22)">
+            <div class="work-card-glyph">🤖</div>
+          </div>
+          <div class="work-card-overlay">
+            <span class="work-tag">Automatización · CRM</span>
+            <h3>FinEdge Autoflow</h3>
+            <p>Sistema de nurturing automático que redujo el tiempo de cierre de ventas en 60%.</p>
+            <a href="#contacto" class="btn btn-ghost btn-sm">Ver caso →</a>
+          </div>
+        </article>
+
+        <article class="work-card" data-reveal="fade-up" data-delay="300" role="listitem">
+          <div class="work-card-img" style="background: linear-gradient(135deg, #0affed11, #ff6b6b22)">
+            <div class="work-card-glyph">📱</div>
+          </div>
+          <div class="work-card-overlay">
+            <span class="work-tag">Social Media · Contenido</span>
+            <h3>CaféBrand LATAM</h3>
+            <p>Crecimiento de 0 a 45K seguidores en 6 meses con estrategia de contenido editorial.</p>
+            <a href="#contacto" class="btn btn-ghost btn-sm">Ver caso →</a>
+          </div>
+        </article>
+
+        <article class="work-card" data-reveal="fade-up" data-delay="450" role="listitem">
+          <div class="work-card-img" style="background: linear-gradient(135deg, #ffd70022, #0affed22)">
+            <div class="work-card-glyph">🚀</div>
+          </div>
+          <div class="work-card-overlay">
+            <span class="work-tag">Diseño Web · SEO</span>
+            <h3>Nexo Propiedades</h3>
+            <p>Rediseño completo con SEO técnico: +400% de tráfico orgánico en 4 meses.</p>
+            <a href="#contacto" class="btn btn-ghost btn-sm">Ver caso →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       PROCESO
+  ══════════════════════════════════════ -->
+  <section class="process" id="proceso" aria-label="Nuestro proceso">
+    <div class="section-container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-tag">Cómo trabajamos</span>
+        <h2 class="section-title">Proceso <em>probado.</em></h2>
+        <p class="section-desc">Un proceso claro y transparente que garantiza resultados excepcionales en cada proyecto.</p>
+      </div>
+
+      <div class="process-steps">
+        <div class="process-step" data-reveal="fade-right" data-delay="0">
+          <div class="step-num" aria-hidden="true">01</div>
+          <div class="step-content">
+            <h3>Diagnóstico Digital</h3>
+            <p>Analizamos tu negocio, competencia y oportunidades para diseñar una estrategia personalizada y con foco en resultados.</p>
+          </div>
+        </div>
+        <div class="process-connector" aria-hidden="true"></div>
+        <div class="process-step" data-reveal="fade-right" data-delay="150">
+          <div class="step-num" aria-hidden="true">02</div>
+          <div class="step-content">
+            <h3>Estrategia &amp; Diseño</h3>
+            <p>Creamos la hoja de ruta y los activos visuales: wireframes, copy, creatividades y estructura técnica de cada solución.</p>
+          </div>
+        </div>
+        <div class="process-connector" aria-hidden="true"></div>
+        <div class="process-step" data-reveal="fade-right" data-delay="300">
+          <div class="step-num" aria-hidden="true">03</div>
+          <div class="step-content">
+            <h3>Ejecución &amp; Lanzamiento</h3>
+            <p>Implementamos con precisión: desarrollo, configuración de campañas, automatizaciones y puesta en producción con pruebas exhaustivas.</p>
+          </div>
+        </div>
+        <div class="process-connector" aria-hidden="true"></div>
+        <div class="process-step" data-reveal="fade-right" data-delay="450">
+          <div class="step-num" aria-hidden="true">04</div>
+          <div class="step-content">
+            <h3>Medición &amp; Escalado</h3>
+            <p>Monitoreamos métricas clave, generamos reportes y optimizamos continuamente para maximizar tu retorno de inversión.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       TESTIMONIALES
+  ══════════════════════════════════════ -->
+  <section class="testimonials" id="nosotros" aria-label="Testimonios de clientes">
+    <div class="section-container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-tag">Lo que dicen</span>
+        <h2 class="section-title">Clientes <em>felices.</em></h2>
+      </div>
+
+      <div class="testimonials-track-wrapper" aria-live="polite">
+        <div class="testimonials-track" id="testimonials-track" role="list">
+
+          <div class="testi-card" role="listitem">
+            <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+            <blockquote>"Marketing DGTL transformó completamente nuestra presencia online. En 3 meses multiplicamos por 4 nuestros leads desde Google. Su equipo es top."</blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background: linear-gradient(135deg, #0affed, #7c3aed)" aria-hidden="true">CM</div>
+              <div>
+                <strong>Carlos Muñoz</strong>
+                <span>CEO · FinEdge Consulting</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card" role="listitem">
+            <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+            <blockquote>"La automatización de nuestro CRM nos ahorró 15 horas semanales de trabajo manual. Ahora el equipo de ventas se enfoca en cerrar, no en tareas admin."</blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background: linear-gradient(135deg, #7c3aed, #ff6b6b)" aria-hidden="true">AR</div>
+              <div>
+                <strong>Ana Rodríguez</strong>
+                <span>Directora Comercial · VoltShop</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card" role="listitem">
+            <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+            <blockquote>"El nuevo sitio web que nos construyeron es visualmente impresionante y convierte mucho mejor. El tráfico orgánico creció 400% en cuatro meses. Increíble equipo."</blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background: linear-gradient(135deg, #0affed, #ffd700)" aria-hidden="true">JP</div>
+              <div>
+                <strong>Jorge Pizarro</strong>
+                <span>Gerente · Nexo Propiedades</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card" role="listitem">
+            <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+            <blockquote>"Empezamos desde cero en Instagram y TikTok. En 6 meses llegamos a 45K seguidores con contenido de calidad y una comunidad súper activa. Súper recomendados."</blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background: linear-gradient(135deg, #ff6b6b, #7c3aed)" aria-hidden="true">MB</div>
+              <div>
+                <strong>María Belén Torres</strong>
+                <span>Fundadora · CaféBrand</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card" role="listitem">
+            <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+            <blockquote>"Las campañas de Google Ads que gestionan son muy eficientes. Pasamos de un CPA de $12,000 a $3,500 en dos meses. Saben exactamente qué hacer con el presupuesto."</blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background: linear-gradient(135deg, #ffd700, #0affed)" aria-hidden="true">DV</div>
+              <div>
+                <strong>Diego Vargas</strong>
+                <span>Marketing Manager · Constructora Sur</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="testi-controls" aria-label="Controles del carrusel">
+        <button class="testi-btn" id="testi-prev" aria-label="Anterior testimonio">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M12 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="testi-dots" id="testi-dots" role="tablist" aria-label="Selector de testimonio"></div>
+        <button class="testi-btn" id="testi-next" aria-label="Siguiente testimonio">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M8 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       BLOG
+  ══════════════════════════════════════ -->
+  <section class="blog" id="blog" aria-label="Artículos del blog">
+    <div class="section-container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-tag">Conocimiento</span>
+        <h2 class="section-title">Nuestros <em>artículos.</em></h2>
+        <p class="section-desc">Insights sobre marketing digital, diseño y tecnología para hacer crecer tu negocio.</p>
+      </div>
+
+      <div class="blog-grid" role="list">
+        <article class="blog-card" data-reveal="fade-up" data-delay="0" role="listitem">
+          <div class="blog-card-img" style="background: linear-gradient(135deg, #0affed15, #7c3aed25)" aria-hidden="true">
+            <span class="blog-emoji">📊</span>
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-tag">Google Ads</span>
+            <h3>5 estrategias de Google Ads que multiplicarán tu ROI en 2025</h3>
+            <p>Descubre las técnicas avanzadas de Performance Max, Smart Bidding y audiencias personalizadas que están dominando el SEM este año.</p>
+            <a href="#contacto" class="blog-link" aria-label="Leer artículo sobre Google Ads">Leer artículo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-reveal="fade-up" data-delay="150" role="listitem">
+          <div class="blog-card-img" style="background: linear-gradient(135deg, #7c3aed25, #ff6b6b15)" aria-hidden="true">
+            <span class="blog-emoji">🤖</span>
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-tag">Automatización</span>
+            <h3>Cómo automatizar tu pipeline de ventas sin perder el toque humano</h3>
+            <p>Guía práctica para implementar flujos de automatización con IA que nutren leads, reducen fricción y mejoran la tasa de cierre.</p>
+            <a href="#contacto" class="blog-link" aria-label="Leer artículo sobre automatización">Leer artículo →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-reveal="fade-up" data-delay="300" role="listitem">
+          <div class="blog-card-img" style="background: linear-gradient(135deg, #ffd70015, #0affed25)" aria-hidden="true">
+            <span class="blog-emoji">🎨</span>
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-tag">Diseño Web</span>
+            <h3>Por qué el diseño web de tu empresa es tu mejor vendedor en 2025</h3>
+            <p>Un sitio web lento, anticuado o confuso pierde clientes en segundos. Te mostramos cómo el diseño impacta directamente en tus conversiones.</p>
+            <a href="#contacto" class="blog-link" aria-label="Leer artículo sobre diseño web">Leer artículo →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FAQ
+  ══════════════════════════════════════ -->
+  <section class="faq" id="faq" aria-label="Preguntas frecuentes">
+    <div class="section-container">
+      <div class="faq-wrapper">
+        <div class="faq-header-col" data-reveal="fade-right">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Preguntas <em>frecuentes.</em></h2>
+          <p>La transparencia es parte de nuestra cultura. Si tienes más dudas, escríbenos.</p>
+          <a href="#contacto" class="btn btn-primary" style="margin-top:2rem;">Hablar con nosotros</a>
+        </div>
+
+        <div class="faq-items" id="faq-items">
+
+          <div class="faq-item" data-reveal="fade-up" data-delay="0">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+              ¿Qué servicios ofrece Marketing DGTL?
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 6l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <p>Ofrecemos diseño y desarrollo web, automatizaciones y CRM, manejo de redes sociales y campañas de Google Ads. También realizamos proyectos integrales que combinan todos nuestros servicios.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal="fade-up" data-delay="100">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+              ¿Cuánto tiempo tarda un proyecto típico?
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 6l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <p>Un sitio web tarda entre 2 y 6 semanas dependiendo de la complejidad. Las campañas de Google Ads se configuran en 5-7 días hábiles. Las automatizaciones varían según los flujos a implementar.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal="fade-up" data-delay="200">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+              ¿Trabajan con empresas de cualquier tamaño?
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 6l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <p>Sí. Trabajamos con emprendedores, pymes y grandes empresas. Adaptamos nuestra metodología y presupuesto a las necesidades reales de cada cliente.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal="fade-up" data-delay="300">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+              ¿Cómo son sus modelos de precio?
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 6l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <p>Ofrecemos proyectos a precio fijo y planes de retención mensual. Tras la consulta inicial enviamos una propuesta detallada con entregables, plazos y valores claros, sin sorpresas.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal="fade-up" data-delay="400">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+              ¿Pueden mejorar mi sitio web existente?
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 6l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5">
+              <p>Absolutamente. Realizamos auditorías de diseño, rendimiento y SEO. Podemos mejorar secciones específicas o hacer un rediseño completo según tus objetivos.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CTA BANNER
+  ══════════════════════════════════════ -->
+  <section class="cta-banner" id="contacto" aria-label="Llamada a la acción">
+    <div class="cta-orb cta-orb--1" aria-hidden="true"></div>
+    <div class="cta-orb cta-orb--2" aria-hidden="true"></div>
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <div class="cta-container">
+      <div class="cta-content" data-reveal="fade-up">
+        <span class="section-tag">¿Listo para crecer?</span>
+        <h2 class="cta-title">Hablemos de tu <br><em class="cta-gradient-text">próximo proyecto.</em></h2>
+        <p class="cta-desc">Agenda una consulta gratuita de 30 minutos. Sin compromiso, con resultados claros desde el primer día.</p>
+        <form class="cta-form" id="cta-form" novalidate aria-label="Formulario de contacto">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name" class="sr-only">Nombre</label>
+              <input type="text" id="contact-name" name="nombre" placeholder="Tu nombre" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="contact-email" class="sr-only">Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="tu@email.com" required autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contact-service" class="sr-only">Servicio de interés</label>
+            <select id="contact-service" name="servicio">
+              <option value="" disabled selected>¿Qué servicio te interesa?</option>
+              <option value="web">Diseño &amp; Desarrollo Web</option>
+              <option value="automatizacion">Automatizaciones &amp; CRM</option>
+              <option value="rrss">Manejo de Redes Sociales</option>
+              <option value="google-ads">Campañas Google Ads</option>
+              <option value="integral">Servicio Integral</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contact-message" class="sr-only">Mensaje</label>
+            <textarea id="contact-message" name="mensaje" placeholder="Cuéntanos sobre tu proyecto..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full magnetic" id="contact-submit">
+            Enviar consulta gratuita
+          </button>
+          <p class="form-note" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo footer-logo" aria-label="Marketing DGTL inicio">
+          <span class="logo-mark">M</span>
+          <span class="logo-text">arketing<em>DGTL</em></span>
+        </a>
+        <p>Transformamos negocios a través del marketing digital estratégico. Somos tu equipo de crecimiento.</p>
+        <div class="footer-social" aria-label="Redes sociales">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.19 8.19 0 0 0 4.77 1.52V6.77a4.85 4.85 0 0 1-1-.08z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Servicios</h4>
+        <ul role="list">
+          <li><a href="#servicios">Diseño Web</a></li>
+          <li><a href="#servicios">Automatizaciones</a></li>
+          <li><a href="#servicios">Redes Sociales</a></li>
+          <li><a href="#servicios">Google Ads</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Empresa</h4>
+        <ul role="list">
+          <li><a href="#trabajos">Trabajos</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#nosotros">Testimonios</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Contacto</h4>
+        <ul role="list">
+          <li><a href="mailto:hola@marketingdgtl.cl">hola@marketingdgtl.cl</a></li>
+          <li><a href="tel:+56912345678">+56 9 1234 5678</a></li>
+          <li><a href="#contacto">Consulta gratuita</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Marketing DGTL · Todos los derechos reservados</p>
+      <p>Hecho con 💙 en Chile</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
